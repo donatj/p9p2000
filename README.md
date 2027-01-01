@@ -9,7 +9,7 @@ This is a toy implementation of Plan 9's 9P2000 as a PHP stream wrapper, allowin
 
 It is very buggy and only works with certain 9P2000 servers.
 
-<img width="1004" height="565" alt="image" src="https://github.com/user-attachments/assets/fd13e288-1391-4f67-a171-e49b93e11573" />
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/8b9a08d8-e6b5-4f01-b66c-354e84ee27dd" />
 
 ## Requirements
 
